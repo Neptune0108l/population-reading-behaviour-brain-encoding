@@ -1,0 +1,9 @@
+﻿condition,condition_label_zh,target_set,n_units,mean_delta_mse_vs_text_only,ci_low_delta_mse,ci_high_delta_mse,mean_delta_pearson_vs_text_only,ci_low_delta_pearson,ci_high_delta_pearson
+P1_text_plus_population_sentence_eye,文本 + 训练折句子平均眼动,right_temporal_language,50,-0.1093473247544254,-0.1565685259181733,-0.0629497491612683,0.0970473828454713,0.066298030793968,0.1283672810479714
+P7_text_plus_pop_sentence_reading_load,文本 + 句子平均阅读负荷组合,right_temporal_language,50,-0.0969484099830021,-0.1371785599974522,-0.0575390350015289,0.0882098682356885,0.0611157919726676,0.1168253104550446
+P8_text_plus_pop_sentence_duration,文本 + 句子平均阅读时间组合,right_temporal_language,50,-0.0910357485287546,-0.1308758107460419,-0.0522194443063133,0.0826191574557951,0.0565918066539859,0.1106694596309143
+P6_text_plus_pop_sentence_log_total_reading_time_sum,文本 + 句子平均单眼动：log total reading time,right_temporal_language,50,-0.0689632424916087,-0.092195478494252,-0.0470631470892104,0.0647727298091771,0.0455337904624325,0.085193139261913
+P6_text_plus_pop_sentence_total_reading_time_sum,文本 + 句子平均单眼动：total reading time,right_temporal_language,50,-0.0531422657215057,-0.0713881030213779,-0.0347820046647476,0.0495407917162505,0.0324975034669408,0.0677239077554124
+P6_text_plus_pop_sentence_mean_fix_duration_mean,文本 + 句子平均单眼动：mean fixation duration,right_temporal_language,50,-0.0527542655436079,-0.0696722461469935,-0.0363104828338872,0.0485777968208767,0.0313455666206581,0.0662108714179641
+P6_text_plus_pop_sentence_fixation_count_sum,文本 + 句子平均单眼动：fixation count,right_temporal_language,50,-0.0444950425124505,-0.0617028630677222,-0.0282362234887585,0.0411400748370206,0.0261237490942652,0.057403523784726
+P6_text_plus_pop_sentence_regression_rate,文本 + 句子平均单眼动：regression rate,right_temporal_language,50,-0.0055527485123073,-0.0105244598926463,-0.0004961980339595,0.0045492142213939,-0.0004189802953674,0.0092735193290859

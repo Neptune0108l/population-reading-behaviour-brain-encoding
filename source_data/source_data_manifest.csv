@@ -1,0 +1,13 @@
+﻿artifact,relative_path,n_rows,purpose
+fig2_leave_sentence_out_boundary,source_data/fig2_leave_sentence_out_boundary.csv,3,Figure 2 main held-out-subject results and generalisation boundary
+fig2_loso_subject_stability,source_data/fig2_loso_subject_stability.csv,150,Figure 2 main held-out-subject results and generalisation boundary
+fig2_main_effects,source_data/fig2_main_effects.csv,12,Figure 2 main held-out-subject results and generalisation boundary
+fig3_incremental_controls,source_data/fig3_incremental_controls.csv,18,Figure 3 incremental controls and correct-pairing negative control
+fig3_pairing_condition_levels,source_data/fig3_pairing_condition_levels.csv,6,Figure 3 incremental controls and correct-pairing negative control
+fig3_pairing_direct_contrast,source_data/fig3_pairing_direct_contrast.csv,3,Figure 3 incremental controls and correct-pairing negative control
+fig4_all_roi_forest,source_data/fig4_all_roi_forest.csv,30,Figure 4 network and ROI specificity
+fig4_target_set_specificity,source_data/fig4_target_set_specificity.csv,6,Figure 4 network and ROI specificity
+fig4_top_roi_ranking,source_data/fig4_top_roi_ranking.csv,30,Figure 4 network and ROI specificity
+fig5_feature_decomposition,source_data/fig5_feature_decomposition.csv,8,Figure 5 eye-feature decomposition and sentence-level coupling
+fig5_sentence_level_coupling,source_data/fig5_sentence_level_coupling.csv,21,Figure 5 eye-feature decomposition and sentence-level coupling
+fig5_split_half_reliability,source_data/fig5_split_half_reliability.csv,8,Figure 5 eye-feature decomposition and sentence-level coupling

@@ -1,0 +1,54 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data and large intermediates
+/results/
+/data/*
+!/data/processed/
+!/data/processed/brain_roi_mask_qc_full.csv
+!/data/processed/joint_supervision_sentence_subject_table.csv
+!/data/processed/README.md
+!/data/roi_masks/
+!/data/roi_masks/evlab/
+*.nii
+*.nii.gz
+!/data/roi_masks/evlab/allParcels-language-SN220.nii
+!/data/roi_masks/evlab/allParcels-MD-HE197.nii
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.hdf5
+
+# Generated figures and reports
+figures/*
+!figures/.gitkeep
+
+# LaTeX/build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.pdf
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

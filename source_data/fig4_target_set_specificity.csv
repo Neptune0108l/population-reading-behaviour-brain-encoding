@@ -1,0 +1,7 @@
+﻿split_scheme,contrast,contrast_label_zh,left_target_set,right_target_set,metric,n_subjects,mean_left_minus_right,ci_low,ci_high,fraction_left_stronger,interpretation
+leave_subject_out,all_language_vs_all_md,all-language 增益是否强于 all-MD,all_language,all_md,mse,50,-0.0375694842475716,-0.0542782449303155,-0.0209012795765123,0.8,负值表示 left target 的 MSE 增益强于 right target
+leave_subject_out,all_language_vs_all_md,all-language 增益是否强于 all-MD,all_language,all_md,pearson,50,0.0338831583468179,0.0145880222876458,0.0524070423090769,0.66,正值表示 left target 的 Pearson 增益强于 right target
+leave_subject_out,right_temporal_vs_all_language,right temporal language 增益是否强于 all-language 平均,right_temporal_language,all_language,mse,50,-0.0606765856369439,-0.0946431233784797,-0.0274139201106893,0.62,负值表示 left target 的 MSE 增益强于 right target
+leave_subject_out,right_temporal_vs_all_language,right temporal language 增益是否强于 all-language 平均,right_temporal_language,all_language,pearson,50,0.0171075795393752,-0.0049875640247368,0.0395553470878663,0.64,正值表示 left target 的 Pearson 增益强于 right target
+leave_subject_out,right_temporal_vs_all_md,right temporal language 增益是否强于 all-MD,right_temporal_language,all_md,mse,50,-0.0982460698845155,-0.1464136795430215,-0.0538430951388298,0.72,负值表示 left target 的 MSE 增益强于 right target
+leave_subject_out,right_temporal_vs_all_md,right temporal language 增益是否强于 all-MD,right_temporal_language,all_md,pearson,50,0.0509907378861932,0.0181783399157395,0.0833432000563436,0.68,正值表示 left target 的 Pearson 增益强于 right target

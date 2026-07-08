@@ -1,0 +1,4 @@
+﻿split_scheme,condition,target_set,n_units,mean_delta_mse_vs_text_only,ci_low_delta_mse,ci_high_delta_mse,mean_delta_pearson_vs_text_only,ci_low_delta_pearson,ci_high_delta_pearson
+leave_sentence_out,P1_text_plus_population_sentence_eye,all_language,31,0.0506403751392525,0.0246694687297581,0.0805945758394049,-0.0052193396078911,-0.0250881299599406,0.0152220804230051
+leave_sentence_out,P1_text_plus_population_sentence_eye,all_md,31,0.0253895645480559,0.0129125448865277,0.0399848687182064,-0.0181231491054947,-0.0325815560460694,-0.0040369110263579
+leave_sentence_out,P1_text_plus_population_sentence_eye,right_temporal_language,31,0.0669750325629953,0.0142593538423248,0.1266985243647869,0.0057122272665638,-0.0367196910520238,0.0472903285273294

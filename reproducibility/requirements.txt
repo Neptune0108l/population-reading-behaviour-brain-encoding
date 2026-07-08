@@ -1,0 +1,10 @@
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.14.1
+matplotlib==3.10.7
+seaborn==0.13.2
+statsmodels==0.14.6
+scikit-learn==1.6.0
+pillow==11.0.0
+nibabel==5.3.2
+nilearn==0.12.1
